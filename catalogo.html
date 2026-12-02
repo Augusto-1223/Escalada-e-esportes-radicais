@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Dinâmico em JSON — Escalada e Esportes Radicais</title>
+    <meta name="description" content="Catálogo dinâmico de atividades e rotas de escalada em rocha, boulder e paraquedismo com busca, filtro, ordenação, resumo e favoritos.">
+    <link rel="canonical" href="https://augusto-1223.github.io/Escalada-e-esportes-radicais/catalogo.html">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="catalogo.js"></script>
+</head>
+<body>
+
+    <a href="#conteudo-principal" class="pular-conteudo">Pular para o conteúdo</a>
+
+    <header>
+        <h1>ESCALADA E ESPORTES RADICAIS</h1>
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Guia de Modalidades e Equipamentos</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="index.html#equipamentos">Equipamentos</a>
+            <a href="index.html#contato">Contato</a>
+        </nav>
+    </header>
+
+    <div class="layout-principal">
+        <main id="conteudo-principal">
+            <section class="caixa">
+                <h2>CATÁLOGO DINÂMICO (JSON)</h2>
+                <p>Explore os registros carregados de <strong>dados.json</strong>, filtre por categoria ou texto, ordene os resultados e marque suas atividades favoritas.</p>
+
+                <form id="filtros" class="grupo-campos">
+                    <legend>Filtrar e ordenar</legend>
+
+                    <div class="linha-dupla">
+                        <div class="campo">
+                            <label for="busca">Buscar por nome ou tag</label>
+                            <input type="search" id="busca" name="busca" placeholder="Ex.: boulder, Uberaba...">
+                        </div>
+
+                        <div class="campo">
+                            <label for="categoria">Categoria</label>
+                            <select id="categoria" name="categoria">
+                                <option value="">Todas as categorias</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="ordem">Ordenar por</label>
+                            <select id="ordem" name="ordem">
+                                <option value="nome">Nome (A–Z)</option>
+                                <option value="dificuldade-desc">Dificuldade (maior para menor)</option>
+                                <option value="dificuldade-asc">Dificuldade (menor para maior)</option>
+                                <option value="altura-desc">Altura / altitude (maior para menor)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="campo-checkbox">
+                        <input type="checkbox" id="apenas-iniciantes" name="apenasIniciantes">
+                        <label for="apenas-iniciantes">Mostrar apenas opções seguras para iniciantes</label>
+                    </div>
+                </form>
+
+                <p id="resumo" role="status" aria-live="polite">Carregando catálogo...</p>
+                <p id="estatisticas-reduce" aria-live="polite"></p>
+
+                <div id="mensagem-vazia" class="caixa" hidden>
+                    <p>Nenhuma atividade encontrada com os filtros selecionados.</p>
+                </div>
+
+                <ul id="lista-catalogo" class="lista-cards" style="list-style: none;"></ul>
+
+                <template id="tpl-item-catalogo">
+                    <li class="card" style="text-align: left;">
+                        <h3 class="item-nome"></h3>
+                        <p class="item-categoria"></p>
+                        <p class="item-local"></p>
+                        <p class="item-metricas"></p>
+                        <p class="item-tags"></p>
+                        <button type="button" class="btn-enviar fav-btn" aria-pressed="false">Favoritar</button>
+                    </li>
+                </template>
+            </section>
+        </main>
+
+        <aside class="barra-lateral" aria-label="Informações complementares">
+            <h2>SOBRE O CATÁLOGO</h2>
+            <p>Dados carregados de <strong>dados.json</strong> com 12 registros e 8 campos por item.</p>
+            <p>Favoritos salvos no <strong>localStorage</strong>.</p>
+        </aside>
+    </div>
+
+    <footer>
+        <p><small>&copy; <time datetime="2026">2026</time> — Escalada e esportes radicais — Atividade 3 (JSON)</small></p>
+    </footer>
+
+</body>
+</html>

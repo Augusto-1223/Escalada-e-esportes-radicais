@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "nome": "Via Clássica da Pedra Branca",
+    "categoria": "Escalada em Rocha",
+    "dificuldade_nivel": 6,
+    "altura_metros": 45,
+    "seguro_para_iniciantes": true,
+    "tags": [
+      "corda",
+      "capacete",
+      "proteção fixa"
+    ],
+    "local": {
+      "cidade": "Uberaba",
+      "estado": "MG"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Diedro do Mirante",
+    "categoria": "Escalada em Rocha",
+    "dificuldade_nivel": 8,
+    "altura_metros": 70,
+    "seguro_para_iniciantes": false,
+    "tags": [
+      "costuras",
+      "mosquetões",
+      "técnica"
+    ],
+    "local": {
+      "cidade": "Sacramento",
+      "estado": "MG"
+    }
+  },
+  {
+    "id": 3,
+    "nome": "Fissura do Vale Verde",
+    "categoria": "Escalada em Rocha",
+    "dificuldade_nivel": 7,
+    "altura_metros": 38,
+    "seguro_para_iniciantes": false,
+    "tags": [
+      "fissura",
+      "freio",
+      "resistência"
+    ],
+    "local": {
+      "cidade": "Delfinópolis",
+      "estado": "MG"
+    }
+  },
+  {
+    "id": 4,
+    "nome": "Muro Escola Serra do Sol",
+    "categoria": "Escalada em Rocha",
+    "dificuldade_nivel": 4,
+    "altura_metros": 22,
+    "seguro_para_iniciantes": true,
+    "tags": [
+      "iniciantes",
+      "cadeirinha",
+      "corda"
+    ],
+    "local": {
+      "cidade": "Uberaba",
+      "estado": "MG"
+    }
+  },
+  {
+    "id": 5,
+    "nome": "Bloco Travessia do Musgo",
+    "categoria": "Boulder",
+    "dificuldade_nivel": 5,
+    "altura_metros": 4,
+    "seguro_para_iniciantes": true,
+    "tags": [
+      "crash pad",
+      "spotter",
+      "equilíbrio"
+    ],
+    "local": {
+      "cidade": "Uberaba",
+      "estado": "MG"
+    }
+  },
+  {
+    "id": 6,
+    "nome": "Teto da Pedra Azul",
+    "categoria": "Boulder",
+    "dificuldade_nivel": 9,
+    "altura_metros": 5,
+    "seguro_para_iniciantes": false,
+    "tags": [
+      "teto",
+      "magnésio",
+      "força"
+    ],
+    "local": {
+      "cidade": "Poços de Caldas",
+      "estado": "MG"
+    }
+  },
+  {
+    "id": 7,
+    "nome": "Areia Branca Problem",
+    "categoria": "Boulder",
+    "dificuldade_nivel": 6,
+    "altura_metros": 4,
+    "seguro_para_iniciantes": true,
+    "tags": [
+      "sapatilha",
+      "movimento curto",
+      "crash pad"
+    ],
+    "local": {
+      "cidade": "Capitólio",
+      "estado": "MG"
+    }
+  },
+  {
+    "id": 8,
+    "nome": "Laje do Sol Nascente",
+    "categoria": "Boulder",
+    "dificuldade_nivel": 7,
+    "altura_metros": 6,
+    "seguro_para_iniciantes": false,
+    "tags": [
+      "aderência",
+      "spotter",
+      "técnica"
+    ],
+    "local": {
+      "cidade": "Ibiraci",
+      "estado": "MG"
+    }
+  },
+  {
+    "id": 9,
+    "nome": "Salto Duplo Horizonte",
+    "categoria": "Paraquedismo",
+    "dificuldade_nivel": 3,
+    "altura_metros": 3600,
+    "seguro_para_iniciantes": true,
+    "tags": [
+      "queda livre",
+      "reserva",
+      "velame"
+    ],
+    "local": {
+      "cidade": "Uberaba",
+      "estado": "MG"
+    }
+  },
+  {
+    "id": 10,
+    "nome": "Queda Livre Alta Altitude",
+    "categoria": "Paraquedismo",
+    "dificuldade_nivel": 7,
+    "altura_metros": 4200,
+    "seguro_para_iniciantes": false,
+    "tags": [
+      "altímetro",
+      "óculos",
+      "macacão"
+    ],
+    "local": {
+      "cidade": "Boituva",
+      "estado": "SP"
+    }
+  },
+  {
+    "id": 11,
+    "nome": "Precisão de Pouso no Cerrado",
+    "categoria": "Paraquedismo",
+    "dificuldade_nivel": 6,
+    "altura_metros": 3000,
+    "seguro_para_iniciantes": false,
+    "tags": [
+      "velame",
+      "controle",
+      "dispositivo automático"
+    ],
+    "local": {
+      "cidade": "Franca",
+      "estado": "SP"
+    }
+  },
+  {
+    "id": 12,
+    "nome": "Batismo nas Nuvens",
+    "categoria": "Paraquedismo",
+    "dificuldade_nivel": 4,
+    "altura_metros": 3300,
+    "seguro_para_iniciantes": true,
+    "tags": [
+      "instrutor",
+      "reserva",
+      "segurança"
+    ],
+    "local": {
+      "cidade": "Uberaba",
+      "estado": "MG"
+    }
+  }
+]
